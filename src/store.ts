@@ -59,6 +59,18 @@ export const sites: Site[] = [
     xp: 30,
   },
   {
+    id: 'india-catalina',
+    name: 'India Catalina',
+    category: 'Monumento',
+    // Coordenadas aproximadas del monumento India Catalina en Cartagena
+    location: { lat: 10.4226, lng: -75.5472 },
+    radius: 25,
+    beaconId: 'culturago-india-catalina',
+    story:
+      'Monumento a la India Catalina, figura histórica y símbolo de encuentro cultural en Cartagena. Punto de referencia en la ciudad amurallada.',
+    xp: 20,
+  },
+  {
     id: 'getsemani',
     name: 'Feria de Fritos (Getsemaní)',
     category: 'Evento',
