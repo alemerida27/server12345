@@ -1,0 +1,50 @@
+{
+  "demo-sofia": {
+    "id": "demo-sofia",
+    "name": "Sofía Martínez",
+    "avatar": "🎨",
+    "bio": "Historiadora y apasionada del arte colonial.",
+    "work": "Guía Cultural Cartagena",
+    "interests": "Historia colonial, arquitectura, café",
+    "qrToken": "culturago-sofia",
+    "xp": 420,
+    "title": "Aventurero",
+    "unlockedSites": 6
+  },
+  "demo-carlos": {
+    "id": "demo-carlos",
+    "name": "Carlos Vega",
+    "avatar": "📸",
+    "bio": "Fotógrafo capturando la magia del Caribe.",
+    "work": "Creador Visual",
+    "interests": "Fotografía urbana, fritos, música en vivo",
+    "qrToken": "culturago-carlos",
+    "xp": 580,
+    "title": "Aventurero",
+    "unlockedSites": 8
+  },
+  "demo-mateo": {
+    "id": "demo-mateo",
+    "name": "Mateo Gómez",
+    "avatar": "🎒",
+    "bio": "Viajero y participante del Hackathon Cultural.",
+    "work": "Desarrollador",
+    "interests": "Tecnología, IA, cultura urbana",
+    "qrToken": "culturago-mateo",
+    "xp": 190,
+    "title": "Novato",
+    "unlockedSites": 2
+  },
+  "c0401434-6ad3-45ed-bd15-736786d0b7db": {
+    "id": "c0401434-6ad3-45ed-bd15-736786d0b7db",
+    "name": "Tester",
+    "avatar": "🧭",
+    "bio": "",
+    "work": "",
+    "interests": "",
+    "qrToken": "acd191aa-9f38-44f9-87c6-5a4b0161c164",
+    "xp": 0,
+    "title": "Novato",
+    "unlockedSites": 0
+  }
+}

@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: culturago-db
+    environment:
+      POSTGRES_USER: culturago
+      POSTGRES_PASSWORD: culturago
+      POSTGRES_DB: culturago
+    ports:
+      - '5432:5432'
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+
+  redis:
+    image: redis:7-alpine
+    container_name: culturago-redis
+    ports:
+      - '6379:6379'
+
+volumes:
+  pgdata:
